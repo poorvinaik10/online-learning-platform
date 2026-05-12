@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Courses</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <h1>LearnHub</h1>
+
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="courses.html">Courses</a></li>
+      <li><a href="dashboard.html">My Courses</a></li>
+      <li><a href="login.html">Login</a></li>
+      <li><a href="signup.html">Signup</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="courses-page">
+
+  <h2>Available Courses</h2>
+
+  <input type="text" id="searchInput" placeholder="Search Courses..." onkeyup="searchCourses()">
+
+ <div class="course-container" id="courseList">
+
+  <div class="course-card">
+    <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=500">
+    <h3>Java Programming</h3>
+    <p>Learn Java basics and OOP concepts</p>
+    <p><strong>Duration:</strong> 6 Weeks</p>
+    <button onclick="enrollCourse('Java Programming')">Enroll</button>
+  </div>
+
+  <div class="course-card">
+    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=500">
+    <h3>Web Development</h3>
+    <p>Learn HTML, CSS and JavaScript</p>
+    <p><strong>Duration:</strong> 8 Weeks</p>
+    <button onclick="enrollCourse('Web Development')">Enroll</button>
+  </div>
+
+  <div class="course-card">
+    <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=500">
+    <h3>Spring MVC</h3>
+    <p>Learn Spring MVC Framework</p>
+    <p><strong>Duration:</strong> 5 Weeks</p>
+    <button onclick="enrollCourse('Spring MVC')">Enroll</button>
+  </div>
+
+  <div class="course-card">
+    <img src="https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=500">
+    <h3>Python Programming</h3>
+    <p>Learn Python basics and projects</p>
+    <p><strong>Duration:</strong> 7 Weeks</p>
+    <button onclick="enrollCourse('Python Programming')">Enroll</button>
+  </div>
+
+  <div class="course-card">
+    <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?w=500">
+    <h3>Data Structures</h3>
+    <p>Learn arrays, linked lists and trees</p>
+    <p><strong>Duration:</strong> 6 Weeks</p>
+    <button onclick="enrollCourse('Data Structures')">Enroll</button>
+  </div>
+
+  <div class="course-card">
+    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=500">
+    <h3>Machine Learning</h3>
+    <p>Introduction to AI and ML concepts</p>
+    <p><strong>Duration:</strong> 10 Weeks</p>
+    <button onclick="enrollCourse('Machine Learning')">Enroll</button>
+  </div>
+
+  <div class="course-card">
+    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=500">
+    <h3>Cloud Computing</h3>
+    <p>Learn AWS and cloud fundamentals</p>
+    <p><strong>Duration:</strong> 5 Weeks</p>
+    <button onclick="enrollCourse('Cloud Computing')">Enroll</button>
+  </div>
+
+  <div class="course-card">
+    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=500">
+    <h3>Cyber Security</h3>
+    <p>Learn ethical hacking basics</p>
+    <p><strong>Duration:</strong> 6 Weeks</p>
+    <button onclick="enrollCourse('Cyber Security')">Enroll</button>
+  </div>
+
+  <div class="course-card">
+    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=500">
+    <h3>Database Management</h3>
+    <p>Learn MySQL and database concepts</p>
+    <p><strong>Duration:</strong> 4 Weeks</p>
+    <button onclick="enrollCourse('Database Management')">Enroll</button>
+  </div>
+
+  <div class="course-card">
+    <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=500">
+    <h3>DevOps</h3>
+    <p>Learn CI/CD and deployment basics</p>
+    <p><strong>Duration:</strong> 5 Weeks</p>
+    <button onclick="enrollCourse('DevOps')">Enroll</button>
+  </div>
+  <div class="course-card">
+  <img src="https://images.unsplash.com/photo-1516321165247-4aa89a48be28?w=500">
+  <h3>Artificial Intelligence</h3>
+  <p>Learn AI concepts and intelligent systems</p>
+  <p><strong>Duration:</strong> 8 Weeks</p>
+  <button onclick="enrollCourse('Artificial Intelligence')">Enroll</button>
+</div>
+
+<div class="course-card">
+  <img src="https://images.unsplash.com/photo-1496171367470-9ed9a91ea931?w=500">
+  <h3>UI/UX Design</h3>
+  <p>Learn modern user interface designing</p>
+  <p><strong>Duration:</strong> 5 Weeks</p>
+  <button onclick="enrollCourse('UI/UX Design')">Enroll</button>
+</div>
+
+<div class="course-card">
+  <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=500">
+  <h3>Android Development</h3>
+  <p>Build Android apps using Java</p>
+  <p><strong>Duration:</strong> 9 Weeks</p>
+  <button onclick="enrollCourse('Android Development')">Enroll</button>
+</div>
+
+<div class="course-card">
+  <img src="https://images.unsplash.com/photo-1484417894907-623942c8ee29?w=500">
+  <h3>Software Testing</h3>
+  <p>Learn manual and automation testing</p>
+  <p><strong>Duration:</strong> 4 Weeks</p>
+  <button onclick="enrollCourse('Software Testing')">Enroll</button>
+</div>
+
+<div class="course-card">
+  <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?w=500">
+  <h3>Data Analytics</h3>
+  <p>Learn data visualization and analytics</p>
+  <p><strong>Duration:</strong> 7 Weeks</p>
+  <button onclick="enrollCourse('Data Analytics')">Enroll</button>
+</div>
+
+</div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

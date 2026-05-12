@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Details</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <h1>LearnHub</h1>
+
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="courses.html">Courses</a></li>
+      <li><a href="dashboard.html">My Courses</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="course-details">
+
+  <h2>Java Programming Course</h2>
+
+  <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=500">
+
+  <p>
+    This course covers Java basics, OOP concepts,
+    exception handling, collections and JDBC.
+  </p>
+
+  <h3>Instructor: John Doe</h3>
+
+  <h3>Duration: 6 Weeks</h3>
+
+  <button onclick="enrollCourse('Java Programming')">
+    Enroll Now
+  </button>
+
+  <h2>Course Lessons</h2>
+
+  <ul class="lesson-list">
+    <li>Introduction to Java</li>
+    <li>OOP Concepts</li>
+    <li>Exception Handling</li>
+    <li>Collections Framework</li>
+    <li>JDBC Basics</li>
+  </ul>
+
+  <h2>Course Video</h2>
+
+  <iframe width="100%" height="400"
+  src="https://www.youtube.com/embed/grEKMHGYyns"
+  title="YouTube video player"
+  frameborder="0"
+  allowfullscreen>
+  </iframe>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
